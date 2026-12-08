@@ -1,0 +1,4 @@
+# 实验四：只提交真实采集结果，排除缓存与多余文件。
+__pycache__/
+.ipynb_checkpoints/
+*.bak
